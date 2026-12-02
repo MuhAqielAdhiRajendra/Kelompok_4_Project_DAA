@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# cache petak OSM (diunduh ulang otomatis bila fitur petak dinyalakan)
+.tile_cache/
+
+# file besar versi lama yang bisa dibuat ulang (osmnx)
+arsip_osm_surakarta/osmnx_cache/
+arsip_osm_surakarta/*.graphml
+
+# brief tugas dari dosen (bukan bagian kode)
+WaImage.jpeg

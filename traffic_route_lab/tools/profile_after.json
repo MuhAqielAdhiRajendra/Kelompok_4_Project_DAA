@@ -1,0 +1,131 @@
+{
+  "rss_mb": {
+    "python_start": 19.6,
+    "idle_after_open": 160.9,
+    "after_first_render": 161.0,
+    "after_search_BFS": 164.4,
+    "after_visualize_BFS": 165.2,
+    "after_reset_BFS": 165.6,
+    "after_search_Greedy": 165.4,
+    "after_visualize_Greedy": 165.4,
+    "after_reset_Greedy": 165.4,
+    "after_search_Backtracking": 192.3,
+    "after_visualize_Backtracking": 196.7,
+    "after_reset_Backtracking": 168.0,
+    "after_search_Dijkstra": 169.8,
+    "after_visualize_Dijkstra": 170.2,
+    "after_reset_Dijkstra": 170.4,
+    "after_compare_all": 171.1,
+    "after_benchmark_10": 176.9,
+    "after_5x_round_1": 177.5,
+    "after_5x_round_2": 177.2,
+    "after_5x_round_3": 177.8,
+    "after_5x_round_4": 177.5,
+    "after_5x_round_5": 177.9
+  },
+  "algo_ms": {
+    "BFS": {
+      "pure_median": 7.09,
+      "with_recording": 24.75
+    },
+    "Greedy": {
+      "pure_median": 17.41,
+      "with_recording": 33.48
+    },
+    "Backtracking": {
+      "pure_median": 257.43,
+      "with_recording": 795.0
+    },
+    "Dijkstra": {
+      "pure_median": 13.44,
+      "with_recording": 35.79
+    }
+  },
+  "events": {
+    "BFS": {
+      "count": 9282,
+      "truncated": false
+    },
+    "Greedy": {
+      "count": 5940,
+      "truncated": false
+    },
+    "Backtracking": {
+      "count": 300001,
+      "truncated": true
+    },
+    "Dijkstra": {
+      "count": 7287,
+      "truncated": false
+    }
+  },
+  "render": {
+    "startup_s": 0.455,
+    "first_full_render_ms": 5.8,
+    "scene_items": 554,
+    "apply_all_events_BFS_ms": 67.4,
+    "render_after_BFS_ms": 109.0,
+    "scene_items_after_BFS": 587,
+    "apply_all_events_Greedy_ms": 29.8,
+    "render_after_Greedy_ms": 68.2,
+    "scene_items_after_Greedy": 585,
+    "apply_all_events_Backtracking_ms": 439.5,
+    "render_after_Backtracking_ms": 169.2,
+    "scene_items_after_Backtracking": 643,
+    "apply_all_events_Dijkstra_ms": 22.4,
+    "render_after_Dijkstra_ms": 76.9,
+    "scene_items_after_Dijkstra": 586,
+    "cpu_percent_during_animation": 78.3,
+    "animation_steps_in_3s": 830
+  },
+  "results": {
+    "BFS": {
+      "travel_time": 11.131204,
+      "hops": 59,
+      "visited": 2540,
+      "explored": 6736,
+      "alternatives": [
+        11.422121,
+        11.934515
+      ]
+    },
+    "Greedy": {
+      "travel_time": 11.614684,
+      "hops": 68,
+      "visited": 1640,
+      "explored": 4294,
+      "alternatives": [
+        14.081807,
+        13.047629
+      ]
+    },
+    "Backtracking": {
+      "travel_time": 6.860389,
+      "hops": 87,
+      "visited": 121454,
+      "explored": 313501,
+      "alternatives": []
+    },
+    "Dijkstra": {
+      "travel_time": 6.860389,
+      "hops": 87,
+      "visited": 1997,
+      "explored": 5282,
+      "alternatives": [
+        6.896517,
+        7.334447
+      ]
+    }
+  },
+  "meta": {
+    "tag": "after",
+    "python": "3.14.3",
+    "bidirectional": true,
+    "pair": [
+      "Stasiun Solo Balapan",
+      "Keraton Surakarta"
+    ],
+    "nodes": 9381,
+    "edges": 24299
+  }
+}

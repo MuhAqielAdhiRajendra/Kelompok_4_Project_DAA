@@ -1,0 +1,685 @@
+{
+ "5840->11818|BFS|1arah": {
+  "path": "d39d10b3e34739d46d4153f657d1d9f6fbffe4c2",
+  "cost": 11.309998286,
+  "km": 4.0019,
+  "visited": 7670,
+  "explored": 19946,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 27617,
+  "steps_sha": "bc9daf62cff39071e64a89d391946f0dcca23c66"
+ },
+ "5840->11818|BFS|2arah": {
+  "path": "d39d10b3e34739d46d4153f657d1d9f6fbffe4c2",
+  "cost": 11.309998286,
+  "km": 4.0019,
+  "visited": 2372,
+  "explored": 6299,
+  "backtracks": 0,
+  "alts": [
+   11.422120857,
+   13.914760714
+  ],
+  "steps_count": 8677,
+  "steps_sha": "fa2cff89b1a3aaf20b6945d93966b2384d7d9823"
+ },
+ "5840->11818|Greedy|1arah": {
+  "path": "3f6c1d4b652c69b96c5a178df543925c7f468b46",
+  "cost": 16.618677143,
+  "km": 5.04054,
+  "visited": 210,
+  "explored": 529,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 740,
+  "steps_sha": "bc52ba2b3a9496ddabe5dfc2f5b236616bdd629e"
+ },
+ "5840->11818|Greedy|2arah": {
+  "path": "c37195c17cc4ad85558d2600cc7acff85f135c2b",
+  "cost": 11.614683571,
+  "km": 3.48357,
+  "visited": 1640,
+  "explored": 4297,
+  "backtracks": 0,
+  "alts": [
+   14.081807143,
+   13.047629286
+  ],
+  "steps_count": 5943,
+  "steps_sha": "4f27fc6fe9af8aa69f4266969724d32fb9282452"
+ },
+ "5840->11818|Backtracking|1arah": {
+  "path": "ad2dd68d87e23b92ddda540f2aa617825c545f58",
+  "cost": 6.860389429,
+  "km": 3.55566,
+  "visited": 304485,
+  "explored": 796858,
+  "backtracks": 304484,
+  "alts": [],
+  "steps_count": 300001,
+  "steps_sha": "21553e267a305e28656306b815fb73d4113713d2"
+ },
+ "5840->11818|Dijkstra|1arah": {
+  "path": "ad2dd68d87e23b92ddda540f2aa617825c545f58",
+  "cost": 6.860389429,
+  "km": 3.55566,
+  "visited": 6827,
+  "explored": 17892,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 24720,
+  "steps_sha": "6893682916b3fae7fe68d13d8f86554c84c73ba7"
+ },
+ "5840->11818|Dijkstra|2arah": {
+  "path": "ad2dd68d87e23b92ddda540f2aa617825c545f58",
+  "cost": 6.860389429,
+  "km": 3.55566,
+  "visited": 1999,
+  "explored": 5291,
+  "backtracks": 0,
+  "alts": [
+   6.896516571,
+   7.334446571
+  ],
+  "steps_count": 7297,
+  "steps_sha": "e0ff5c8dc47fac85e95292e061e7c363aa243cd6"
+ },
+ "6094->4253|BFS|1arah": {
+  "path": "0ff439a9e80dff85c569b61e7f7c99cb709cb531",
+  "cost": 54.803534143,
+  "km": 28.90435,
+  "visited": 10832,
+  "explored": 27972,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 38805,
+  "steps_sha": "0e13b5e0eefd8fb8858e6e12a45178d9e57711ef"
+ },
+ "6094->4253|BFS|2arah": {
+  "path": "f90a3b580842f533ac8785eceed287c0008570d5",
+  "cost": 58.627976286,
+  "km": 31.4542,
+  "visited": 6448,
+  "explored": 16912,
+  "backtracks": 0,
+  "alts": [
+   16.864728,
+   11.439567143
+  ],
+  "steps_count": 23366,
+  "steps_sha": "32501f0f1bdd5d905af857b60f98846680b0c87e"
+ },
+ "6094->4253|Greedy|1arah": {
+  "path": "24091a7dac8dcf078434376dd5e4f8d3347248fb",
+  "cost": 15.282974,
+  "km": 5.23144,
+  "visited": 129,
+  "explored": 359,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 489,
+  "steps_sha": "d8c18cd850573ad418cbf8481392acd725c1a056"
+ },
+ "6094->4253|Greedy|2arah": {
+  "path": "a380b316c6b969b6d65fa866c67ffca41e63fb0f",
+  "cost": 16.177059,
+  "km": 5.51385,
+  "visited": 5540,
+  "explored": 14464,
+  "backtracks": 0,
+  "alts": [
+   16.777696429,
+   18.543977143
+  ],
+  "steps_count": 20010,
+  "steps_sha": "dcfd461f8b5dedee4b3b9f524d763f6e8f2779f8"
+ },
+ "6094->4253|Backtracking|1arah": {
+  "path": "1bc41d213c2cbba7eef670996473d82331dd66a9",
+  "cost": 8.027651429,
+  "km": 4.77207,
+  "visited": 529961,
+  "explored": 1396156,
+  "backtracks": 529960,
+  "alts": [],
+  "steps_count": 300001,
+  "steps_sha": "df6627d577bf9cbc823ba81b47ef4d82c6665d46"
+ },
+ "6094->4253|Dijkstra|1arah": {
+  "path": "1bc41d213c2cbba7eef670996473d82331dd66a9",
+  "cost": 8.027651429,
+  "km": 4.77207,
+  "visited": 7484,
+  "explored": 19519,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 27004,
+  "steps_sha": "11cd3a770f60c71ea10b25cdb6f39540da8e9632"
+ },
+ "6094->4253|Dijkstra|2arah": {
+  "path": "1bc41d213c2cbba7eef670996473d82331dd66a9",
+  "cost": 8.027651429,
+  "km": 4.77207,
+  "visited": 4602,
+  "explored": 12172,
+  "backtracks": 0,
+  "alts": [
+   8.783449286,
+   9.195162857
+  ],
+  "steps_count": 16780,
+  "steps_sha": "c0d59b1061b638eb503ccbb7969f488151a61338"
+ },
+ "9925->8450|BFS|1arah": {
+  "path": "5a22b2224d36e997e3fb2c883811ff6645fd677e",
+  "cost": 5.095374286,
+  "km": 1.7591,
+  "visited": 1439,
+  "explored": 3796,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 5236,
+  "steps_sha": "554d83622ab7caf12830183d978e798f78de7a3c"
+ },
+ "9925->8450|BFS|2arah": {
+  "path": "5a22b2224d36e997e3fb2c883811ff6645fd677e",
+  "cost": 5.095374286,
+  "km": 1.7591,
+  "visited": 734,
+  "explored": 1912,
+  "backtracks": 0,
+  "alts": [
+   3.728057857,
+   5.405402857
+  ],
+  "steps_count": 2652,
+  "steps_sha": "43f3568c792ea8ed1eac7fe9bcc0700612304ad9"
+ },
+ "9925->8450|Greedy|1arah": {
+  "path": "90933e94573cf9c6d1f1df0e91f5f808d7964130",
+  "cost": 2.694965,
+  "km": 1.2224,
+  "visited": 30,
+  "explored": 76,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 107,
+  "steps_sha": "5a0064d8f7b13a37234f0a33841ded5c084726ed"
+ },
+ "9925->8450|Greedy|2arah": {
+  "path": "90933e94573cf9c6d1f1df0e91f5f808d7964130",
+  "cost": 2.694965,
+  "km": 1.2224,
+  "visited": 31054,
+  "explored": 80730,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 111786,
+  "steps_sha": "cbd62cdfdb9fccc7b018913bda26076ed0bff7ed"
+ },
+ "9925->8450|Backtracking|1arah": {
+  "path": "90933e94573cf9c6d1f1df0e91f5f808d7964130",
+  "cost": 2.694965,
+  "km": 1.2224,
+  "visited": 1500,
+  "explored": 4148,
+  "backtracks": 1499,
+  "alts": [],
+  "steps_count": 8333,
+  "steps_sha": "efc48ae21de153e7ebc90c20848bc90042bd525b"
+ },
+ "9925->8450|Dijkstra|1arah": {
+  "path": "90933e94573cf9c6d1f1df0e91f5f808d7964130",
+  "cost": 2.694965,
+  "km": 1.2224,
+  "visited": 1293,
+  "explored": 3373,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 4667,
+  "steps_sha": "a4757d028cb96e30dec1a1e780b030ebf0b67690"
+ },
+ "9925->8450|Dijkstra|2arah": {
+  "path": "90933e94573cf9c6d1f1df0e91f5f808d7964130",
+  "cost": 2.694965,
+  "km": 1.2224,
+  "visited": 591,
+  "explored": 1519,
+  "backtracks": 0,
+  "alts": [
+   3.181033571,
+   3.491641429
+  ],
+  "steps_count": 2116,
+  "steps_sha": "870b192666b5da466783b041c4fb4c15f6788c58"
+ },
+ "7411->14184|BFS|1arah": {
+  "path": "67dcc820af9a33eb8894cbcfb317509897de04f7",
+  "cost": 85.538485143,
+  "km": 44.64372,
+  "visited": 12862,
+  "explored": 33402,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 46265,
+  "steps_sha": "33648dda3b0738d070fa95e672178dde4d528a2d"
+ },
+ "7411->14184|BFS|2arah": {
+  "path": "687471cf97e1b2e2e820e4b26073e2a5c79ff407",
+  "cost": 92.820188,
+  "km": 47.21483,
+  "visited": 13231,
+  "explored": 34882,
+  "backtracks": 0,
+  "alts": [
+   84.731651429,
+   87.736329857
+  ],
+  "steps_count": 48119,
+  "steps_sha": "1fd04a6df475074c0f36bccd7fb7a19548f0cc4e"
+ },
+ "7411->14184|Greedy|1arah": {
+  "path": "c8fdb6be4b40fa8718013de6e4da06c9d18ec231",
+  "cost": 79.718983571,
+  "km": 41.90729,
+  "visited": 109,
+  "explored": 279,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 389,
+  "steps_sha": "56068a8d727771c18cbba4942bd9bcde10dccaf9"
+ },
+ "7411->14184|Greedy|2arah": {
+  "path": "42609552e268521c2d980e69a3b39eb7d7bd9248",
+  "cost": 64.848547429,
+  "km": 37.35979,
+  "visited": 24534,
+  "explored": 63760,
+  "backtracks": 0,
+  "alts": [
+   65.459501714,
+   84.498049571
+  ],
+  "steps_count": 88300,
+  "steps_sha": "d894c75389f73153316558f68bc5b4163f556f26"
+ },
+ "7411->14184|Backtracking|1arah": {
+  "path": "32d004ff0ff540435b1195b3634bcf8b0432a269",
+  "cost": 62.679267286,
+  "km": 40.21385,
+  "visited": 3000002,
+  "explored": 7776572,
+  "backtracks": 2999729,
+  "alts": [],
+  "steps_count": 300001,
+  "steps_sha": "d4a6b2f69e18d9735416a104f87a120b913d534b"
+ },
+ "7411->14184|Dijkstra|1arah": {
+  "path": "5dcdf455c41729aae18c984927893a1e4f0d3a69",
+  "cost": 44.189265286,
+  "km": 33.81162,
+  "visited": 11639,
+  "explored": 29968,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 41608,
+  "steps_sha": "0c85e9bb1f0643f1a70680702837cc254128a9eb"
+ },
+ "7411->14184|Dijkstra|2arah": {
+  "path": "5dcdf455c41729aae18c984927893a1e4f0d3a69",
+  "cost": 44.189265286,
+  "km": 33.81162,
+  "visited": 15153,
+  "explored": 39518,
+  "backtracks": 0,
+  "alts": [
+   49.435351143,
+   51.958023429
+  ],
+  "steps_count": 54677,
+  "steps_sha": "6dd0310ae8320bcfdfb6bf2f010cb1926e9b5169"
+ },
+ "9171->14038|BFS|1arah": {
+  "path": "00d288a70007b70fe1bd7595a8a88b945861e44b",
+  "cost": 86.257779714,
+  "km": 46.38381,
+  "visited": 5534,
+  "explored": 14374,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 19909,
+  "steps_sha": "57d5dd724a2102d95a312683818aaf0f8420a277"
+ },
+ "9171->14038|BFS|2arah": {
+  "path": "00d288a70007b70fe1bd7595a8a88b945861e44b",
+  "cost": 86.257779714,
+  "km": 46.38381,
+  "visited": 5282,
+  "explored": 14042,
+  "backtracks": 0,
+  "alts": [
+   103.377556429,
+   110.023212571
+  ],
+  "steps_count": 19330,
+  "steps_sha": "47fcb78739aa48cb28e69bb31092b5b99388a5a9"
+ },
+ "9171->14038|Greedy|1arah": {
+  "path": "c5744e6c759456ef503aef14e44482772f41fd66",
+  "cost": 104.847374571,
+  "km": 51.60581,
+  "visited": 231,
+  "explored": 630,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 862,
+  "steps_sha": "a6f73a19adf6e945afc6e96a04bc86eab0812eb3"
+ },
+ "9171->14038|Greedy|2arah": {
+  "path": "f68cd4b24e1f569c504dcc053332a7e744bb164b",
+  "cost": 85.885692714,
+  "km": 46.08836,
+  "visited": 31054,
+  "explored": 80730,
+  "backtracks": 0,
+  "alts": [
+   98.184678571
+  ],
+  "steps_count": 111788,
+  "steps_sha": "b8e206ded277b0c3598ea8a580e94cda59b099a3"
+ },
+ "9171->14038|Backtracking|1arah": {
+  "path": "1bc8c0ab8eecf15fe8730f56156cff77903aaa4f",
+  "cost": 91.523953,
+  "km": 57.44087,
+  "visited": 3000002,
+  "explored": 7794060,
+  "backtracks": 2999660,
+  "alts": [],
+  "steps_count": 300001,
+  "steps_sha": "935ccacc911baca41c61973b6a4b0a3d42b35b8c"
+ },
+ "9171->14038|Dijkstra|1arah": {
+  "path": "8419dfd27a5262ccbdba7b90a151bbd8d7f65b9f",
+  "cost": 56.462843857,
+  "km": 41.46413,
+  "visited": 11144,
+  "explored": 28575,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 39720,
+  "steps_sha": "9264ed83b346d167a7a0c0561fec26cbb6fc5e95"
+ },
+ "9171->14038|Dijkstra|2arah": {
+  "path": "8419dfd27a5262ccbdba7b90a151bbd8d7f65b9f",
+  "cost": 56.462843857,
+  "km": 41.46413,
+  "visited": 16095,
+  "explored": 41752,
+  "backtracks": 0,
+  "alts": [
+   59.707265,
+   64.785854857
+  ],
+  "steps_count": 57854,
+  "steps_sha": "2c1f9a52ff176ecbed82e357d0fad1811e1a31f5"
+ },
+ "15142->12799|BFS|1arah": {
+  "path": "4f612d10d4207992aaa692398310e39c74926804",
+  "cost": 14.733438,
+  "km": 3.69509,
+  "visited": 5357,
+  "explored": 14143,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 19501,
+  "steps_sha": "d2509fa634689e2e05fa6efd4df03b83fe87987a"
+ },
+ "15142->12799|BFS|2arah": {
+  "path": "8e7cf12b3d01a922065d70b70d2ad56a9ed30603",
+  "cost": 14.357638,
+  "km": 3.69365,
+  "visited": 2017,
+  "explored": 5509,
+  "backtracks": 0,
+  "alts": [
+   17.849428,
+   10.04993
+  ],
+  "steps_count": 7532,
+  "steps_sha": "5c6b02ee260bb61a3131f0ad8611721890bdfa4d"
+ },
+ "15142->12799|Greedy|1arah": {
+  "path": "6fc5764fc9c758e2bd9c159fbf1d6c5f61ca743d",
+  "cost": 11.483268,
+  "km": 4.03107,
+  "visited": 71,
+  "explored": 213,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 285,
+  "steps_sha": "c12093a48b29865bb0f56f785bdf6f636dd45540"
+ },
+ "15142->12799|Greedy|2arah": {
+  "path": "d1faa946a42a8c54ad99e383fcbe34a5ab32b362",
+  "cost": 11.861644,
+  "km": 4.10132,
+  "visited": 132,
+  "explored": 404,
+  "backtracks": 0,
+  "alts": [
+   11.880166,
+   10.235632
+  ],
+  "steps_count": 542,
+  "steps_sha": "75b6dffb1bedcde5be20ee202de7653a2e1e506b"
+ },
+ "15142->12799|Backtracking|1arah": {
+  "path": "53babbf1d8e3658d7026b5df116034c7726a7c5a",
+  "cost": 6.46767,
+  "km": 3.44706,
+  "visited": 76593,
+  "explored": 220077,
+  "backtracks": 76592,
+  "alts": [],
+  "steps_count": 300001,
+  "steps_sha": "3fb2c42d33816934d5894b2a531d77dd36a382a3"
+ },
+ "15142->12799|Dijkstra|1arah": {
+  "path": "53babbf1d8e3658d7026b5df116034c7726a7c5a",
+  "cost": 6.46767,
+  "km": 3.44706,
+  "visited": 2024,
+  "explored": 5540,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 7565,
+  "steps_sha": "74969bdcdb737700bf1bb011f9209dfb79384009"
+ },
+ "15142->12799|Dijkstra|2arah": {
+  "path": "53babbf1d8e3658d7026b5df116034c7726a7c5a",
+  "cost": 6.46767,
+  "km": 3.44706,
+  "visited": 2038,
+  "explored": 5593,
+  "backtracks": 0,
+  "alts": [
+   6.607554,
+   7.122038
+  ],
+  "steps_count": 7637,
+  "steps_sha": "79826e02a981f4d6c7d16b2ec8c8d76deeaa9fec"
+ },
+ "7629->7402|BFS|1arah": {
+  "path": "2006f51766df616514f950f81244d64ffabec253",
+  "cost": 20.827374286,
+  "km": 9.85774,
+  "visited": 4540,
+  "explored": 11687,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 16228,
+  "steps_sha": "5de364d5803b1e01074192c73538347b203f4b06"
+ },
+ "7629->7402|BFS|2arah": {
+  "path": "2006f51766df616514f950f81244d64ffabec253",
+  "cost": 20.827374286,
+  "km": 9.85774,
+  "visited": 2574,
+  "explored": 6943,
+  "backtracks": 0,
+  "alts": [
+   50.006696429,
+   23.813194286
+  ],
+  "steps_count": 9523,
+  "steps_sha": "5983360727a8d84901beb4d409415091b1fd8870"
+ },
+ "7629->7402|Greedy|1arah": {
+  "path": "297be9917271b4a241388be4ddd83af696712fbc",
+  "cost": 22.480882857,
+  "km": 9.62516,
+  "visited": 546,
+  "explored": 1443,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 1990,
+  "steps_sha": "29607f8d9c952dc80e1b5f918d88518ef722b85b"
+ },
+ "7629->7402|Greedy|2arah": {
+  "path": "dfb150e48c9efc5fa984f410e6e635b04479cfd6",
+  "cost": 22.744612857,
+  "km": 9.76963,
+  "visited": 8093,
+  "explored": 21018,
+  "backtracks": 0,
+  "alts": [
+   36.263338429,
+   36.837132
+  ],
+  "steps_count": 29117,
+  "steps_sha": "e38c0c4df34022ac6f4bfd2950b69671f7ce643b"
+ },
+ "7629->7402|Backtracking|1arah": {
+  "path": "32e671880ce241437435a8076f767efd6f089d66",
+  "cost": 16.340122857,
+  "km": 8.77962,
+  "visited": 150831,
+  "explored": 403746,
+  "backtracks": 150830,
+  "alts": [],
+  "steps_count": 300001,
+  "steps_sha": "c2761c00917ea95a640a90eab581a247f2a2b0a9"
+ },
+ "7629->7402|Dijkstra|1arah": {
+  "path": "32e671880ce241437435a8076f767efd6f089d66",
+  "cost": 16.340122857,
+  "km": 8.77962,
+  "visited": 3890,
+  "explored": 10294,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 14185,
+  "steps_sha": "349171fa004a8a4e72e552f88cbcc657874c1167"
+ },
+ "7629->7402|Dijkstra|2arah": {
+  "path": "32e671880ce241437435a8076f767efd6f089d66",
+  "cost": 16.340122857,
+  "km": 8.77962,
+  "visited": 9066,
+  "explored": 23575,
+  "backtracks": 0,
+  "alts": [
+   19.700168714,
+   30.71954
+  ],
+  "steps_count": 32647,
+  "steps_sha": "a1bf4df050c7cf6b3d0660dc45180d0c192ab5b0"
+ },
+ "8320->14009|BFS|1arah": {
+  "path": "9a0f05971f4f1d8a52fe02f859c4c3e98b1fee6d",
+  "cost": 87.420553857,
+  "km": 45.76551,
+  "visited": 9785,
+  "explored": 25542,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 35328,
+  "steps_sha": "a7a5b5706dfc6d168b14df14e7b04b206831f6cd"
+ },
+ "8320->14009|BFS|2arah": {
+  "path": "15e41c3326377af8b00b68592a2bdfe79d6f25ec",
+  "cost": 87.050623857,
+  "km": 45.76684,
+  "visited": 6442,
+  "explored": 17110,
+  "backtracks": 0,
+  "alts": [
+   84.030967714,
+   124.540100429
+  ],
+  "steps_count": 23558,
+  "steps_sha": "855f148022c2da82e76e97253983d4eec2970359"
+ },
+ "8320->14009|Greedy|1arah": {
+  "path": "cead0166c392ba3bdb9bdaeaca2d2206a93595fa",
+  "cost": 92.681158286,
+  "km": 45.1984,
+  "visited": 196,
+  "explored": 542,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 739,
+  "steps_sha": "d25ea014964993b691e24822921e56435de02db1"
+ },
+ "8320->14009|Greedy|2arah": {
+  "path": "1f08211f4165900f32e20a2415283d5946196c83",
+  "cost": 84.671168286,
+  "km": 42.62238,
+  "visited": 31054,
+  "explored": 80730,
+  "backtracks": 0,
+  "alts": [
+   92.977378286
+  ],
+  "steps_count": 111788,
+  "steps_sha": "bd670d455090e4fd4caade9f583b5162de91cc63"
+ },
+ "8320->14009|Backtracking|1arah": {
+  "path": "e26246b73becdb435569527f2caa013c04daab37",
+  "cost": 60.273037,
+  "km": 39.69389,
+  "visited": 3000002,
+  "explored": 7777398,
+  "backtracks": 2999739,
+  "alts": [],
+  "steps_count": 300001,
+  "steps_sha": "e54f20c3c97df525e4f8787dc5b39348b5b4a03c"
+ },
+ "8320->14009|Dijkstra|1arah": {
+  "path": "2fe42f82be97d74b13569b3fc15f1d7d3e92ec4c",
+  "cost": 48.999483857,
+  "km": 36.45561,
+  "visited": 11558,
+  "explored": 29735,
+  "backtracks": 0,
+  "alts": [],
+  "steps_count": 41294,
+  "steps_sha": "8bcfcf6f8217482a70c32293054c19201d63f341"
+ },
+ "8320->14009|Dijkstra|2arah": {
+  "path": "2fe42f82be97d74b13569b3fc15f1d7d3e92ec4c",
+  "cost": 48.999483857,
+  "km": 36.45561,
+  "visited": 15344,
+  "explored": 39989,
+  "backtracks": 0,
+  "alts": [
+   51.579518143,
+   55.659623571
+  ],
+  "steps_count": 55339,
+  "steps_sha": "7ef252e9ea694bb87c90dd6402ec08965749f368"
+ }
+}
